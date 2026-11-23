@@ -1,0 +1,64 @@
+{
+ "pecas": [
+  {
+   "arquivo": "post1-terca-final.jpg",
+   "formato": "post",
+   "modelo": "chamada",
+   "tag": "Terça-feira",
+   "titulo": "Sábado\ntem *final*",
+   "tamanho": 140,
+   "sub": "Final da Libertadores no sábado à tarde: refri e sucos gelados, snacks e chocolate pelo iFood, todos os dias até meia-noite.",
+   "chips": [
+    "Refri",
+    "Sucos",
+    "Snacks",
+    "Chocolate",
+    "Tabacaria"
+   ]
+  },
+  {
+   "arquivo": "post2-sexta-sabado-abastecido.jpg",
+   "formato": "post",
+   "modelo": "foto",
+   "foto": "_assets/fachada-frente.jpg",
+   "tag": "Sexta-feira",
+   "titulo": "Sábado\n*abastecido*",
+   "tamanho": 118,
+   "alcool": true,
+   "sub": "Gelo, carvão, cerveja e refri num pedido só. Pede hoje e fica tranquilo.",
+   "chips": [
+    "Cerveja",
+    "Gelo",
+    "Carvão",
+    "Refri",
+    "Água"
+   ]
+  },
+  {
+   "arquivo": "post3-domingo-brasa.jpg",
+   "formato": "post",
+   "modelo": "chamada",
+   "tag": "Domingo",
+   "titulo": "Brasa acesa?\n*A gente leva*",
+   "tamanho": 100,
+   "alcool": true,
+   "sub": "Carvão, gelo, cerveja, refri e sucos pelo iFood ou WhatsApp. Abrimos às 9h.",
+   "chips": [
+    "Carvão",
+    "Gelo",
+    "Cerveja",
+    "Refri",
+    "Sucos"
+   ]
+  },
+  {
+   "arquivo": "story-semana-fome.jpg",
+   "formato": "story",
+   "modelo": "chamada",
+   "tag": "Hoje",
+   "titulo": "Fome\nàs 23h?\n*Tem aqui*",
+   "tamanho": 150,
+   "sub": "Chocolate, miojo, biscoito e snacks. Peça pelo iFood ou WhatsApp, até 00h."
+  }
+ ]
+}
