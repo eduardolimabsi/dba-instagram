@@ -1,0 +1,6 @@
+{"pecas":[
+ {"arquivo":"aviso-taxas-post.jpg","formato":"post","modelo":"chamada","tag":"Aviso aos clientes","titulo":"Pix, débito\ne crédito\n*têm taxa*","tamanho":118,
+  "sub":"Em cada venda, os bancos e as maquininhas cobram uma taxa da loja. Obrigado pela compreensão!","chips":["Pix","Débito","Crédito"]},
+ {"arquivo":"aviso-taxas-story.jpg","formato":"story","modelo":"chamada","tag":"Aviso aos clientes","titulo":"Pix, débito\ne crédito\n*têm taxa*","tamanho":130,
+  "sub":"Em cada venda, os bancos e as maquininhas cobram uma taxa da loja. Obrigado pela compreensão!","chips":["Pix","Débito","Crédito"]}
+]}
