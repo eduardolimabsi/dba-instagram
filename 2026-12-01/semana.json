@@ -1,0 +1,19 @@
+{
+ "pecas": [
+  {"arquivo": "post1-terca-rodada-final.jpg", "formato": "post", "modelo": "chamada", "tag": "Terça-feira",
+   "titulo": "Quarta tem\n*rodada final*", "tamanho": 112,
+   "sub": "Última rodada do Brasileirão, quarta às 21h30. Refri e sucos gelados, snacks e chocolate pelo iFood, até meia-noite.",
+   "chips": ["Refri", "Sucos", "Snacks", "Chocolate", "Tabacaria"]},
+  {"arquivo": "post2-sexta-fim-de-semana-gelado.jpg", "formato": "post", "modelo": "foto", "foto": "_assets/fachada.jpg", "tag": "Sexta-feira",
+   "titulo": "Fim de semana\n*gelado*", "tamanho": 112, "alcool": true,
+   "sub": "Cerveja, gelo, carvão e refri num pedido só. Garante hoje e curte o sábado.",
+   "chips": ["Cerveja", "Gelo", "Carvão", "Refri", "Energético"]},
+  {"arquivo": "post3-domingo-sem-sair.jpg", "formato": "post", "modelo": "chamada", "tag": "Domingo",
+   "titulo": "Domingo\nsem sair\n*de casa*", "tamanho": 126, "alcool": true,
+   "sub": "Carvão, gelo, cerveja, refri e sucos pelo iFood ou WhatsApp. Abrimos às 9h.",
+   "chips": ["Carvão", "Gelo", "Cerveja", "Refri", "Sucos"]},
+  {"arquivo": "story-semana-doce.jpg", "formato": "story", "modelo": "chamada", "tag": "Hoje",
+   "titulo": "Vontade\nde doce?\n*Pede já*", "tamanho": 150,
+   "sub": "Chocolate, biscoito, snacks e sucos. Peça pelo iFood ou WhatsApp, até 00h."}
+ ]
+}
