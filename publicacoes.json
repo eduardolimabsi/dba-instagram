@@ -1,0 +1,12 @@
+{
+  "_como_usar": "Registro de tudo que foi criado no Metricool (posts e stories), para controlar o limite do plano: 20 publicações por mês. Conta pelo mês da data de publicação, incluindo stories. 'modo': 'agendado' = agendado normalmente na segunda; 'na-hora' = passou do limite, publicado por uma tarefa avulsa minutos antes do horário; 'manual' = Metricool recusou e o Eduardo foi avisado para postar à mão.",
+  "limite_mensal": 20,
+  "publicacoes": [
+    {"data": "2026-12-01T10:00", "tipo": "POST", "arquivo": "2026-12-01/post1-terca-rodada-final.jpg", "modo": "agendado", "metricool_id": 447496023},
+    {"data": "2026-12-01T18:00", "tipo": "STORY", "arquivo": "2026-12-01/story-semana-doce.jpg", "modo": "agendado", "metricool_id": 447496085},
+    {"data": "2026-12-04T10:00", "tipo": "POST", "arquivo": "2026-12-01/post2-sexta-fim-de-semana-gelado.jpg", "modo": "agendado", "metricool_id": 447496046},
+    {"data": "2026-12-04T18:00", "tipo": "STORY", "arquivo": "2026-12-01/story-semana-doce.jpg", "modo": "agendado", "metricool_id": 447496109},
+    {"data": "2026-12-06T10:00", "tipo": "POST", "arquivo": "2026-12-01/post3-domingo-sem-sair.jpg", "modo": "agendado", "metricool_id": 447496066},
+    {"data": "2026-12-06T18:00", "tipo": "STORY", "arquivo": "2026-12-01/story-semana-doce.jpg", "modo": "agendado", "metricool_id": 447496130}
+  ]
+}

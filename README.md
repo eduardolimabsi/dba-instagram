@@ -12,3 +12,9 @@ As imagens são publicadas pelo Metricool a partir dos links públicos deste rep
 ## Calendário de datas
 `calendario.json` lista feriados (nacionais e do DF), datas comerciais e locais (ex.: aniversário de Ceilândia) com o que fazer em cada uma.
 Toda segunda a tarefa semanal verifica os próximos 14 dias e cria flyers extras. Preencha "horario" quando a loja abrir em horário diferente num feriado.
+
+## Limite do Metricool (20 publicações/mês)
+`publicacoes.json` registra cada post e story criado no Metricool, contando pelo mês da data de publicação.
+Enquanto o mês tiver menos de 20, a tarefa de segunda agenda normalmente. A partir da 21ª, ou se o Metricool recusar por limite,
+cada publicação vira uma tarefa avulsa que roda uns 5 minutos antes do horário e cria o post para dali a 2 minutos ("publicar na hora").
+Se mesmo assim o Metricool recusar, o Eduardo recebe uma notificação com a arte e a legenda para postar à mão.
