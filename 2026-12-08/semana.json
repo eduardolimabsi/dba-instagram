@@ -1,0 +1,64 @@
+{
+ "pecas": [
+  {
+   "arquivo": "post1-terca-dezembro-quente.jpg",
+   "formato": "post",
+   "modelo": "foto",
+   "foto": "_assets/fachada-frente.jpg",
+   "tag": "Terça-feira",
+   "titulo": "Dezembro\nquente, *refri*\n*gelado*",
+   "tamanho": 104,
+   "sub": "Refri e sucos gelados, chocolate, biscoito e miojo. Tudo pelo iFood ou WhatsApp, até meia-noite.",
+   "chips": [
+    "Refri",
+    "Sucos",
+    "Chocolate",
+    "Biscoito",
+    "Tabacaria"
+   ]
+  },
+  {
+   "arquivo": "post2-sexta-comeca-aqui.jpg",
+   "formato": "post",
+   "modelo": "chamada",
+   "tag": "Sexta-feira",
+   "titulo": "O fim de\nsemana\n*começa aqui*",
+   "tamanho": 120,
+   "alcool": true,
+   "sub": "Cerveja gelada, gelo, carvão e refri num pedido só. Pede hoje e fica tranquilo até domingo.",
+   "chips": [
+    "Cerveja",
+    "Gelo",
+    "Carvão",
+    "Refri",
+    "Energético"
+   ]
+  },
+  {
+   "arquivo": "post3-domingo-tem-brasa.jpg",
+   "formato": "post",
+   "modelo": "chamada",
+   "tag": "Domingo",
+   "titulo": "Domingo\ntem *brasa*",
+   "tamanho": 140,
+   "alcool": true,
+   "sub": "Abrimos às 9h. Carvão, gelo, cerveja, refri e sucos pelo iFood ou WhatsApp, sem sair do churrasco.",
+   "chips": [
+    "Carvão",
+    "Gelo",
+    "Cerveja",
+    "Refri",
+    "Sucos"
+   ]
+  },
+  {
+   "arquivo": "story-semana-lanche.jpg",
+   "formato": "story",
+   "modelo": "chamada",
+   "tag": "Hoje",
+   "titulo": "Lanche\nda noite?\n*A gente leva*",
+   "tamanho": 128,
+   "sub": "Miojo, biscoito, chocolate, snacks e refri. Peça pelo iFood ou WhatsApp, até 00h."
+  }
+ ]
+}
