@@ -59,6 +59,45 @@ h1 em{font-style:normal;color:var(--amarelo)}
 .legal{font-size:20px;color:#8E8E8E;margin-top:18px;white-space:nowrap}
 """
 
+# Enfeite de Natal (opcional, "enfeite": "natal"): gorro no logo, pisca-pisca no topo e estrelinhas.
+CSS += """
+.logobox{position:relative;align-self:flex-start;z-index:3}
+.gorro{position:absolute;left:-58px;top:-64px;width:150px;transform:rotate(-28deg);filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+.pisca{position:absolute;left:0;top:0;width:1080px;height:150px;z-index:2;pointer-events:none}
+.estrela{position:absolute;z-index:1;color:var(--amarelo)}
+"""
+GORRO = """<svg class="gorro" viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
+ <path d="M22 128 C40 70 80 22 150 18 C172 17 186 30 182 52 C170 40 150 40 138 56 C120 80 132 112 140 128 Z" fill="#D8261C"/>
+ <path d="M60 128 C74 84 104 48 150 30" stroke="#A81A12" stroke-width="7" fill="none" opacity=".5"/>
+ <rect x="10" y="118" width="148" height="38" rx="19" fill="#F4F4F4"/>
+ <circle cx="184" cy="56" r="17" fill="#F4F4F4"/>
+</svg>"""
+
+def pisca_pisca(h):
+    cores = ["#FFC400", "#D8261C", "#FFFFFF", "#2FA84F"]
+    pts, bulbs = [], []
+    n = 15
+    for i in range(n + 1):
+        x = i * 1080 / n
+        y = 34 + (34 if i % 2 else 0)
+        pts.append((x, y))
+    d = f"M{pts[0][0]:.0f} {pts[0][1]}"
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        d += f" Q{(x0+x1)/2:.0f} {max(y0, y1)+26} {x1:.0f} {y1}"
+    for i in range(n):
+        x = (pts[i][0] + pts[i+1][0]) / 2
+        y = max(pts[i][1], pts[i+1][1]) + 13
+        c = cores[i % len(cores)]
+        bulbs.append(f'<g transform="translate({x:.0f} {y:.0f})"><circle r="22" fill="{c}" opacity=".28"/>'
+                     f'<rect x="-6" y="-12" width="12" height="9" rx="2" fill="#444"/>'
+                     f'<ellipse cx="0" cy="8" rx="10" ry="15" fill="{c}"/></g>')
+    estrelas = "".join(
+        f'<svg class="estrela" style="left:{x}px;top:{y}px;width:{s}px;opacity:{o}" viewBox="0 0 24 24">'
+        f'<path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z" fill="currentColor"/></svg>'
+        for x, y, s, o in [(940, 190, 46, .95), (1000, 300, 26, .7), (880, 330, 20, .55), (760, 200, 22, .6)])
+    return (f'<svg class="pisca" viewBox="0 0 1080 150" xmlns="http://www.w3.org/2000/svg">'
+            f'<path d="{d}" stroke="#6A6A6A" stroke-width="4" fill="none"/>{"".join(bulbs)}</svg>{estrelas}')
+
 def titulo_html(t):
     t = html.escape(t)
     t = re.sub(r"\*(.+?)\*", r"<em>\1</em>", t)
@@ -76,7 +115,12 @@ def peca_html(p):
         partes.append(f'<div class="foto" style="background-image:url({data_uri(p["foto"])})"></div>')
     else:
         partes.append('<div class="faixa"></div><div class="faixa b"></div>')
-    corpo = [f'<img class="logo" src="{LOGO}">']
+    natal = p.get("enfeite") == "natal"
+    if natal:
+        partes.append(pisca_pisca(h))
+        corpo = [f'<div class="logobox"><img class="logo" src="{LOGO}">{GORRO}</div>']
+    else:
+        corpo = [f'<img class="logo" src="{LOGO}">']
     if modelo == "foto":
         corpo.append(f'<div style="height:{fh-430 if not story else fh-520}px"></div>')
     if p.get("tag"): corpo.append(f'<div class="tag">{html.escape(p["tag"])}</div>')
