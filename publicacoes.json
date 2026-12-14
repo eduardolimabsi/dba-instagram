@@ -147,15 +147,15 @@
       "data": "2026-12-24T09:00",
       "tipo": "STORY",
       "arquivo": "2026-12-25-feriado/vespera-natal-story.jpg",
-      "modo": "manual",
-      "obs": "21ª/22ª de dezembro; tarefa avulsa não pôde ser criada (criação de tarefa agendada exige aprovação do Eduardo); Eduardo avisado para postar à mão"
+      "modo": "na-hora",
+      "tarefa_id": "trig_016pUNoJoFCFNj2Ea1bcRXvF"
     },
     {
       "data": "2026-12-25T10:00",
       "tipo": "STORY",
       "arquivo": "2026-12-25-feriado/natal-story.jpg",
-      "modo": "manual",
-      "obs": "21ª/22ª de dezembro; tarefa avulsa não pôde ser criada (criação de tarefa agendada exige aprovação do Eduardo); Eduardo avisado para postar à mão"
+      "modo": "na-hora",
+      "tarefa_id": "trig_017Uf4cxXvqaooGdGuqLWSUg"
     }
   ]
 }
