@@ -1,0 +1,46 @@
+{
+ "pecas": [
+  {
+   "arquivo": "post1-terca-calor-gelado.jpg",
+   "formato": "post",
+   "modelo": "foto",
+   "foto": "_assets/fachada.jpg",
+   "tag": "Terça-feira",
+   "titulo": "Calorão?\nTem *gelado*\n*aqui*",
+   "tamanho": 110,
+   "sub": "Refri e sucos gelados, snacks, chocolate e tabacaria. Peça pelo iFood ou WhatsApp, até meia-noite.",
+   "chips": ["Refri", "Sucos", "Snacks", "Chocolate", "Tabacaria"]
+  },
+  {
+   "arquivo": "post2-sexta-antes-do-natal.jpg",
+   "formato": "post",
+   "modelo": "chamada",
+   "tag": "Sexta-feira",
+   "titulo": "Último fim\nde semana\n*antes do Natal*",
+   "tamanho": 112,
+   "alcool": true,
+   "sub": "Cerveja gelada, gelo, carvão e refri num pedido só. Pede hoje e curte o fim de semana sem correria.",
+   "chips": ["Cerveja", "Gelo", "Carvão", "Refri", "Energético"]
+  },
+  {
+   "arquivo": "post3-domingo-gelo-na-porta.jpg",
+   "formato": "post",
+   "modelo": "chamada",
+   "tag": "Domingo",
+   "titulo": "Brasa acesa,\n*gelo na porta*",
+   "tamanho": 100,
+   "alcool": true,
+   "sub": "Abrimos às 9h. Carvão, gelo, cerveja, refri e sucos pelo iFood ou WhatsApp, sem sair do churrasco.",
+   "chips": ["Carvão", "Gelo", "Cerveja", "Refri", "Sucos"]
+  },
+  {
+   "arquivo": "story-semana-noite-quente.jpg",
+   "formato": "story",
+   "modelo": "chamada",
+   "tag": "Hoje",
+   "titulo": "Noite\nquente?\n*Refri gelado*",
+   "tamanho": 124,
+   "sub": "Refri, sucos, snacks e chocolate. Peça pelo iFood ou WhatsApp, até 00h."
+  }
+ ]
+}

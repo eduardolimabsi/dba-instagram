@@ -1,0 +1,8 @@
+{"pecas":[
+ {"arquivo":"natal-ceia-post.jpg","formato":"post","modelo":"foto","foto":"_assets/fachada-frente.jpg","tag":"Natal · Quinta 24/12","titulo":"Ceia de Natal\n*sem correria*","tamanho":100,"alcool":true,
+  "sub":"Garanta as bebidas, o gelo e o que faltar pra ceia. Peça pelo iFood ou WhatsApp.","chips":["Gelo","Cerveja","Refri","Sucos","Chocolate"]},
+ {"arquivo":"vespera-natal-story.jpg","formato":"story","modelo":"foto","foto":"_assets/fachada.jpg","tag":"Véspera de Natal","titulo":"Estamos\n*abertos*\nhoje","tamanho":140,
+  "sub":"Faltou gelo, refri ou chocolate pra ceia? Peça pelo iFood ou WhatsApp."},
+ {"arquivo":"natal-story.jpg","formato":"story","modelo":"chamada","tag":"25 de dezembro","titulo":"Feliz\n*Natal*","tamanho":170,
+  "sub":"Estamos abertos no feriado. Peça pelo iFood ou WhatsApp."}
+]}
