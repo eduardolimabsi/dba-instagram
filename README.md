@@ -29,10 +29,10 @@ cada publicação vira uma tarefa avulsa que roda uns 5 minutos antes do horári
 Se mesmo assim o Metricool recusar, o Eduardo recebe uma notificação com a arte e a legenda para postar à mão.
 
 ## Regras de fotos e legendas (pedido do Eduardo, 15/12/2026)
-- Foto com bebida alcoólica aparecendo sai **embaçada** (lista `FOTOS_COM_ALCOOL` no `_template/render.py`; o script aplica sozinho). Fachadas e fotos de refri/mercearia ficam nítidas.
+- Foto com bebida alcoólica ou produto de tabacaria aparecendo sai **embaçada** (lista `FOTOS_COM_ALCOOL` no `_template/render.py`; o script aplica sozinho). Fachadas e fotos de refri/mercearia ficam nítidas.
 - Legendas nunca usam palavras que o Instagram restringe. Na prática:
   - nada de palavras de venda junto com álcool: venda, vende, vendemos, compre, comprar, preço, R$, promoção, oferta, desconto, barato, liquidação;
   - nada de incentivo a excesso: open bar, trincando, beber até cair, ressaca, "rodada", "sem limite";
-  - nada de produtos de tabaco: cigarro, tabaco, essência, narguilé, vape, pod, seda;
+  - nada de tabacaria: a palavra "tabacaria" e produtos (cigarro, tabaco, essência, narguilé, vape, pod, seda, isqueiro) não entram na legenda nem nos chips da arte;
   - hashtags sem nome de bebida alcoólica ou de venda (sem #cerveja, #bebidas, #drinks, #deliverydebebidas, #sextou); use só as locais: #ceilandia #ceilandiasul #brasiliadf #distribuidora #deliveryceilandia #churrasco #domingo #fimdesemana #natal;
   - aviso legal na legenda: "Beba com moderação. Proibido para menores de 18 anos." (sem a palavra "venda").

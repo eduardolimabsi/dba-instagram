@@ -14,7 +14,7 @@ O JSON tem uma lista "pecas"; cada peça tem:
   preco    : ex. "19,99" (modelo "oferta" — só com oferta REAL enviada pelo Eduardo)
   alcool   : true se a peça fala de bebida alcoólica (adiciona aviso legal)
   desfoque : true/false para forçar ou tirar o embaçado da foto. Sem o campo, as fotos da lista
-             FOTOS_COM_ALCOOL saem embaçadas automaticamente (pedido do Eduardo, 15/12/2026).
+             FOTOS_COM_ALCOOL (álcool e tabacaria) saem embaçadas automaticamente (pedido do Eduardo, 15/12/2026).
 """
 import sys, json, pathlib, base64, html, re
 from playwright.sync_api import sync_playwright
@@ -30,9 +30,10 @@ def data_uri(rel):
 
 LOGO = data_uri("_assets/logo.png")
 
-# Fotos em que aparece bebida alcoólica: saem embaçadas (só fica nítido o que não é álcool).
+# Fotos em que aparece bebida alcoólica ou produto de tabacaria: saem embaçadas.
 FOTOS_COM_ALCOOL = {"camara-fria.jpg", "geladeiras.jpg", "balcao-tabacaria.jpg",
-                    "balcao-destilados-atendente.jpg", "vitrine-entrada.jpg", "vitrine-essencias.jpg"}
+                    "balcao-destilados-atendente.jpg", "vitrine-entrada.jpg", "vitrine-essencias.jpg",
+                    "vitrine-narguile.jpg", "vitrine-chicletes.jpg"}
 
 # Cores da marca: preto e amarelo da fachada, vermelho do logo.
 CSS = """
