@@ -113,7 +113,7 @@
       "tipo": "POST",
       "arquivo": "2026-12-15/post2-sexta-antes-do-natal.jpg",
       "modo": "agendado",
-      "metricool_id": 470403112
+      "metricool_id": 470457160
     },
     {
       "data": "2026-12-18T18:00",
@@ -127,7 +127,7 @@
       "tipo": "POST",
       "arquivo": "2026-12-15/post3-domingo-gelo-na-porta.jpg",
       "modo": "agendado",
-      "metricool_id": 470403131
+      "metricool_id": 470457174
     },
     {
       "data": "2026-12-20T18:00",
@@ -141,7 +141,7 @@
       "tipo": "POST",
       "arquivo": "2026-12-25-feriado/natal-ceia-post.jpg",
       "modo": "agendado",
-      "metricool_id": 468103944
+      "metricool_id": 470457191
     },
     {
       "data": "2026-12-24T09:00",
