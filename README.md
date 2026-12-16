@@ -6,6 +6,9 @@ As imagens são publicadas pelo Metricool a partir dos links públicos deste rep
 ## Padrão visual
 - Base preta (#0D0D0D) e amarelo da fachada (#FFC400); vermelho do logo (#D8261C) só para preço.
 - Logo `_assets/logo.png` sempre no topo à esquerda; foto real da loja em `_assets/`.
+- Fotos da loja (Eduardo, dez/2026): `fachada.jpg` e `fachada-frente.jpg` (fachada), `camara-fria.jpg` (câmara fria com cerveja: sexta/esquenta),
+  `geladeiras.jpg` (parede de geladeiras: bebidas variadas, churrasco, feriados), `estoque-refri.jpg` (estoque de refri: posts sem álcool, calor),
+  `balcao-tabacaria.jpg` (balcão com destilados e tabacaria: posts de tabacaria; tem funcionário na foto). Vá alternando para não repetir.
 - Modelos: `chamada` (tipográfico), `foto` (foto da loja no topo), `oferta` (produto + preço).
 - Gerar: `python3 _template/render.py <pasta> <pasta>/semana.json`
 

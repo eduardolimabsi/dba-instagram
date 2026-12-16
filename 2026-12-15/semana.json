@@ -9,29 +9,49 @@
    "titulo": "Calorão?\nTem *gelado*\n*aqui*",
    "tamanho": 110,
    "sub": "Refri e sucos gelados, snacks, chocolate e tabacaria. Peça pelo iFood ou WhatsApp, até meia-noite.",
-   "chips": ["Refri", "Sucos", "Snacks", "Chocolate", "Tabacaria"]
+   "chips": [
+    "Refri",
+    "Sucos",
+    "Snacks",
+    "Chocolate",
+    "Tabacaria"
+   ]
   },
   {
    "arquivo": "post2-sexta-antes-do-natal.jpg",
    "formato": "post",
-   "modelo": "chamada",
+   "modelo": "foto",
    "tag": "Sexta-feira",
-   "titulo": "Último fim\nde semana\n*antes do Natal*",
-   "tamanho": 112,
+   "titulo": "Último fim de semana\n*antes do Natal*",
+   "tamanho": 86,
    "alcool": true,
    "sub": "Cerveja gelada, gelo, carvão e refri num pedido só. Pede hoje e curte o fim de semana sem correria.",
-   "chips": ["Cerveja", "Gelo", "Carvão", "Refri", "Energético"]
+   "chips": [
+    "Cerveja",
+    "Gelo",
+    "Carvão",
+    "Refri",
+    "Energético"
+   ],
+   "foto": "_assets/camara-fria.jpg"
   },
   {
    "arquivo": "post3-domingo-gelo-na-porta.jpg",
    "formato": "post",
-   "modelo": "chamada",
+   "modelo": "foto",
    "tag": "Domingo",
    "titulo": "Brasa acesa,\n*gelo na porta*",
    "tamanho": 100,
    "alcool": true,
    "sub": "Abrimos às 9h. Carvão, gelo, cerveja, refri e sucos pelo iFood ou WhatsApp, sem sair do churrasco.",
-   "chips": ["Carvão", "Gelo", "Cerveja", "Refri", "Sucos"]
+   "chips": [
+    "Carvão",
+    "Gelo",
+    "Cerveja",
+    "Refri",
+    "Sucos"
+   ],
+   "foto": "_assets/geladeiras.jpg"
   },
   {
    "arquivo": "story-semana-noite-quente.jpg",
@@ -41,6 +61,16 @@
    "titulo": "Noite\nquente?\n*Refri gelado*",
    "tamanho": 124,
    "sub": "Refri, sucos, snacks e chocolate. Peça pelo iFood ou WhatsApp, até 00h."
+  },
+  {
+   "arquivo": "story-semana-noite-quente-foto.jpg",
+   "formato": "story",
+   "modelo": "foto",
+   "tag": "Hoje",
+   "titulo": "Noite\nquente?\n*Refri gelado*",
+   "tamanho": 118,
+   "sub": "Refri, sucos, snacks e chocolate. Peça pelo iFood ou WhatsApp, até 00h.",
+   "foto": "_assets/estoque-refri.jpg"
   }
  ]
 }
