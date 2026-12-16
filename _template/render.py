@@ -13,6 +13,8 @@ O JSON tem uma lista "pecas"; cada peça tem:
   foto     : caminho da foto (modelo "foto"), relativo à raiz do repositório
   preco    : ex. "19,99" (modelo "oferta" — só com oferta REAL enviada pelo Eduardo)
   alcool   : true se a peça fala de bebida alcoólica (adiciona aviso legal)
+  desfoque : true/false para forçar ou tirar o embaçado da foto. Sem o campo, as fotos da lista
+             FOTOS_COM_ALCOOL saem embaçadas automaticamente (pedido do Eduardo, 15/12/2026).
 """
 import sys, json, pathlib, base64, html, re
 from playwright.sync_api import sync_playwright
@@ -27,6 +29,10 @@ def data_uri(rel):
     return f"data:{mime};base64," + base64.b64encode(p.read_bytes()).decode()
 
 LOGO = data_uri("_assets/logo.png")
+
+# Fotos em que aparece bebida alcoólica: saem embaçadas (só fica nítido o que não é álcool).
+FOTOS_COM_ALCOOL = {"camara-fria.jpg", "geladeiras.jpg", "balcao-tabacaria.jpg",
+                    "balcao-destilados-atendente.jpg", "vitrine-entrada.jpg", "vitrine-essencias.jpg"}
 
 # Cores da marca: preto e amarelo da fachada, vermelho do logo.
 CSS = """
@@ -47,7 +53,8 @@ h1 em{font-style:normal;color:var(--amarelo)}
 .sub{font-size:38px;line-height:1.32;margin-top:28px;color:#E6E6E6;max-width:900px}
 .chips{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .chip{border:3px solid var(--amarelo);color:#fff;font-size:29px;font-weight:500;padding:8px 24px;border-radius:999px}
-.foto{position:absolute;left:0;top:0;width:1080px;height:var(--fh);background-size:cover;background-position:center}
+.foto{position:absolute;left:0;top:0;width:1080px;height:var(--fh);overflow:hidden}
+.fotoimg{position:absolute;inset:0;background-size:cover;background-position:center}
 .foto:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,.15) 35%,var(--preto) 100%)}
 .preco{display:flex;align-items:flex-start;gap:8px;margin-top:30px;color:var(--amarelo);font-family:'Inter Display',sans-serif;font-weight:900}
 .preco small{font-size:56px;margin-top:22px}.preco b{font-size:190px;line-height:1;letter-spacing:-6px}
@@ -112,7 +119,9 @@ def peca_html(p):
     fh = 1000 if story else 700
     partes = []
     if modelo == "foto":
-        partes.append(f'<div class="foto" style="background-image:url({data_uri(p["foto"])})"></div>')
+        embaca = p.get("desfoque", pathlib.Path(p["foto"]).name in FOTOS_COM_ALCOOL)
+        filtro = "filter:blur(6px);transform:scale(1.06);" if embaca else ""
+        partes.append(f'<div class="foto"><div class="fotoimg" style="{filtro}background-image:url({data_uri(p["foto"])})"></div></div>')
     else:
         partes.append('<div class="faixa"></div><div class="faixa b"></div>')
     natal = p.get("enfeite") == "natal"
