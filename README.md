@@ -8,7 +8,13 @@ As imagens são publicadas pelo Metricool a partir dos links públicos deste rep
 - Logo `_assets/logo.png` sempre no topo à esquerda; foto real da loja em `_assets/`.
 - Fotos da loja (Eduardo, dez/2026): `fachada.jpg` e `fachada-frente.jpg` (fachada), `camara-fria.jpg` (câmara fria com cerveja: sexta/esquenta),
   `geladeiras.jpg` (parede de geladeiras: bebidas variadas, churrasco, feriados), `estoque-refri.jpg` (estoque de refri: posts sem álcool, calor),
-  `balcao-tabacaria.jpg` (balcão com destilados e tabacaria: posts de tabacaria; tem funcionário na foto). Vá alternando para não repetir.
+  `balcao-tabacaria.jpg` (balcão com destilados e tabacaria; tem funcionário na foto).
+  Segundo lote: `mercearia-doces.jpg` (Snickers, Mentos, copos térmicos: posts de mercearia/doce), `mercearia-balas.jpg` (Mentos, balas, Trident),
+  `vitrine-chicletes.jpg` (chicletes e pirulitos), `vitrine-entrada.jpg` (vitrine da entrada com destilados e a moldura amarela: posts gerais),
+  `balcao-destilados-atendente.jpg` (destilados; funcionário de frente — só usar com autorização dele).
+  Fotos com produtos de tabaco em destaque (`vitrine-essencias.jpg`, `vitrine-narguile.jpg`): NÃO usar como imagem principal —
+  a lei brasileira restringe propaganda de produtos de tabaco fora do ponto de venda e o Instagram proíbe promover a venda de tabaco.
+  Vá alternando as fotos para não repetir.
 - Modelos: `chamada` (tipográfico), `foto` (foto da loja no topo), `oferta` (produto + preço).
 - Gerar: `python3 _template/render.py <pasta> <pasta>/semana.json`
 
