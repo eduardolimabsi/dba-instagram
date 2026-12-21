@@ -164,6 +164,76 @@
       "modo": "na-hora",
       "metricool_id": 470356019,
       "obs": "vídeo da câmara fria enviado pelo Eduardo, publicado na hora a pedido dele; Metricool aceitou mesmo acima de 20"
+    },
+    {
+      "data": "2026-12-22T10:00",
+      "tipo": "POST",
+      "arquivo": "2026-12-22/post1-terca-sobremesa.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-22T18:00",
+      "tipo": "STORY",
+      "arquivo": "2026-12-22/story-semana-visita.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-25T11:00",
+      "tipo": "POST",
+      "arquivo": "2026-12-22/post2-sexta-natal-abertos.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-25T18:00",
+      "tipo": "STORY",
+      "arquivo": "2026-12-22/story-semana-visita.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-27T10:00",
+      "tipo": "POST",
+      "arquivo": "2026-12-22/post3-domingo-ultimo-do-ano.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-27T18:00",
+      "tipo": "STORY",
+      "arquivo": "2026-12-22/story-semana-visita.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-28T10:00",
+      "tipo": "POST",
+      "arquivo": "2027-01-01-feriado/reveillon-post.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-30T18:00",
+      "tipo": "STORY",
+      "arquivo": "2027-01-01-feriado/reveillon-story-30.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2026-12-31T09:00",
+      "tipo": "STORY",
+      "arquivo": "2027-01-01-feriado/reveillon-story-31.jpg",
+      "modo": "manual",
+      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+    },
+    {
+      "data": "2027-01-01T10:00",
+      "tipo": "STORY",
+      "arquivo": "2027-01-01-feriado/ano-novo-story.jpg",
+      "modo": "agendado",
+      "metricool_id": 478271724
     }
   ]
 }
