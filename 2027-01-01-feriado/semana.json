@@ -1,0 +1,15 @@
+{"pecas":[
+ {"arquivo":"reveillon-post.jpg","formato":"post","modelo":"foto","foto":"_assets/geladeiras.jpg","tag":"Réveillon · Quinta 31/12",
+  "titulo":"Virada\n*abastecida*","tamanho":118,"alcool":true,
+  "sub":"Gelo, espumante, cerveja e carvão: garanta antes. Entrega só pelo iFood.",
+  "chips":["Gelo","Espumante","Cerveja","Carvão","Refri"]},
+ {"arquivo":"reveillon-story-30.jpg","formato":"story","modelo":"chamada","tag":"Falta 1 dia",
+  "titulo":"Já tem\ngelo pra\n*virada?*","tamanho":150,
+  "sub":"Gelo, carvão, refri e sucos: garanta hoje e evite a correria. Entrega só pelo iFood."},
+ {"arquivo":"reveillon-story-31.jpg","formato":"story","modelo":"foto","foto":"_assets/fachada-frente.jpg","tag":"31 de dezembro",
+  "titulo":"Estamos\n*abertos*\nhoje","tamanho":140,
+  "sub":"Faltou gelo, refri ou carvão pra virada? Entrega só pelo iFood."},
+ {"arquivo":"ano-novo-story.jpg","formato":"story","modelo":"chamada","tag":"1º de janeiro",
+  "titulo":"Feliz\n*2027*","tamanho":190,
+  "sub":"Estamos abertos no feriado. Entrega só pelo iFood."}
+]}
