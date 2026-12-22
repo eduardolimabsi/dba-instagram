@@ -22,11 +22,11 @@ As imagens são publicadas pelo Metricool a partir dos links públicos deste rep
 `calendario.json` lista feriados (nacionais e do DF), datas comerciais e locais (ex.: aniversário de Ceilândia) com o que fazer em cada uma.
 Toda segunda a tarefa semanal verifica os próximos 14 dias e cria flyers extras. Preencha "horario" quando a loja abrir em horário diferente num feriado.
 
-## Limite do Metricool (20 publicações/mês)
-`publicacoes.json` registra cada post e story criado no Metricool, contando pelo mês da data de publicação.
-Enquanto o mês tiver menos de 20, a tarefa de segunda agenda normalmente. A partir da 21ª, ou se o Metricool recusar por limite,
-cada publicação vira uma tarefa avulsa que roda uns 5 minutos antes do horário e cria o post para dali a 2 minutos ("publicar na hora").
-Se mesmo assim o Metricool recusar, o Eduardo recebe uma notificação com a arte e a legenda para postar à mão.
+## Limite do Metricool (20 publicações/mês) e Muse
+`publicacoes.json` registra cada post e story, contando pelo mês da data de publicação. Só contam no limite os modos `agendado` e `na-hora` (feitos pelo Metricool).
+Acima de 20 o Metricool aceita o agendamento, mas falha na hora de publicar ("You have reached your Metricool account limit."), inclusive no "publicar agora".
+Por isso, da 21ª publicação do mês em diante, a tarefa de segunda monta `muse/agenda.md` e o Eduardo cola no Muse (agente da Meta) o pedido para agendar tudo:
+os posts ficam agendados no próprio Instagram e os stories ficam no Muse, que publica na hora. Registro com `"modo": "muse"`. As tarefas avulsas de "publicar na hora" foram abandonadas em 22/12/2026.
 
 ## Regras de fotos e legendas (pedido do Eduardo, 15/12/2026)
 - Foto com bebida alcoólica ou produto de tabacaria aparecendo sai **embaçada** (lista `FOTOS_COM_ALCOOL` no `_template/render.py`; o script aplica sozinho). Fachadas e fotos de refri/mercearia ficam nítidas.
