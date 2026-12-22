@@ -256,7 +256,15 @@
       "tipo": "POST",
       "arquivo": "2026-12-22-retornavel/chegou-retornavel-post.jpg",
       "modo": "manual",
-      "obs": "publicado pelo Eduardo direto no Metricool (\"publicar agora\"), funcionou mesmo acima do limite"
+      "obs": "o \"publicar agora\" do Eduardo também falhou (id 480526941, 11h07): limite do Metricool"
+    },
+    {
+      "data": "2026-12-22T11:11",
+      "tipo": "STORY",
+      "arquivo": "2026-12-22-retornavel/chegou-retornavel-story.jpg",
+      "modo": "manual",
+      "metricool_id": 480531368,
+      "obs": "falhou: \"You have reached your Metricool account limit.\"; postar pelo app do Instagram"
     }
   ]
 }
