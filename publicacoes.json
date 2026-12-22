@@ -1,5 +1,5 @@
 {
-  "_como_usar": "Registro de tudo que foi criado no Metricool (posts e stories), para controlar o limite do plano: 20 publicações por mês. Conta pelo mês da data de publicação, incluindo stories. 'modo': 'agendado' = agendado normalmente na segunda; 'na-hora' = passou do limite, publicado por uma tarefa avulsa minutos antes do horário; 'manual' = Metricool recusou e o Eduardo foi avisado para postar à mão.",
+  "_como_usar": "Registro de tudo que foi criado no Metricool (posts e stories), para controlar o limite do plano: 20 publicações por mês. Conta pelo mês da data de publicação, incluindo stories. 'modo': 'agendado' = agendado normalmente na segunda; 'na-hora' = passou do limite, publicado por uma tarefa avulsa minutos antes do horário; 'manual' = Metricool recusou e o Eduardo foi avisado para postar à mão. 'muse' = agendado/publicado pelo Muse (Meta) a partir de muse/agenda.md; não conta no limite do Metricool.",
   "limite_mensal": 20,
   "publicacoes": [
     {
@@ -170,63 +170,63 @@
       "tipo": "POST",
       "arquivo": "2026-12-22/post1-terca-sobremesa.jpg",
       "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "obs": "passou do horário; remarcado para 23/12 10h na agenda do Muse"
     },
     {
       "data": "2026-12-22T18:00",
       "tipo": "STORY",
       "arquivo": "2026-12-22/story-semana-visita.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2026-12-25T11:00",
       "tipo": "POST",
       "arquivo": "2026-12-22/post2-sexta-natal-abertos.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2026-12-25T18:00",
       "tipo": "STORY",
       "arquivo": "2026-12-22/story-semana-visita.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2026-12-27T10:00",
       "tipo": "POST",
       "arquivo": "2026-12-22/post3-domingo-ultimo-do-ano.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2026-12-27T18:00",
       "tipo": "STORY",
       "arquivo": "2026-12-22/story-semana-visita.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2026-12-28T10:00",
       "tipo": "POST",
       "arquivo": "2027-01-01-feriado/reveillon-post.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2026-12-30T18:00",
       "tipo": "STORY",
       "arquivo": "2027-01-01-feriado/reveillon-story-30.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2026-12-31T09:00",
       "tipo": "STORY",
       "arquivo": "2027-01-01-feriado/reveillon-story-31.jpg",
-      "modo": "manual",
-      "obs": "tarefa avulsa não criada em 21/12 (precisa de aprovação do Eduardo); aguardando ele liberar ou postar à mão"
+      "modo": "muse",
+      "obs": "agendado pelo Muse a partir de muse/agenda.md (posts no agendamento do Instagram, stories dentro do Muse)"
     },
     {
       "data": "2027-01-01T10:00",
@@ -265,6 +265,34 @@
       "modo": "manual",
       "metricool_id": 480531368,
       "obs": "falhou: \"You have reached your Metricool account limit.\"; postar pelo app do Instagram"
+    },
+    {
+      "data": "2026-12-23T10:00",
+      "tipo": "POST",
+      "arquivo": "2026-12-22/post1-terca-sobremesa.jpg",
+      "modo": "muse",
+      "obs": "remarcado de 22/12; agendado pelo Muse"
+    },
+    {
+      "data": "2026-12-22T11:30",
+      "tipo": "POST",
+      "arquivo": "2026-12-22-retornavel/chegou-retornavel-post.jpg",
+      "modo": "muse",
+      "obs": "publicado pelo Muse no ato"
+    },
+    {
+      "data": "2026-12-24T09:00",
+      "tipo": "STORY",
+      "arquivo": "",
+      "modo": "muse",
+      "obs": "agendado no Muse; a tarefa avulsa do Metricool para o mesmo horário vai falhar no limite"
+    },
+    {
+      "data": "2026-12-25T10:00",
+      "tipo": "STORY",
+      "arquivo": "",
+      "modo": "muse",
+      "obs": "agendado no Muse; a tarefa avulsa do Metricool para o mesmo horário vai falhar no limite"
     }
   ]
 }
