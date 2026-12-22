@@ -249,7 +249,14 @@
       "arquivo": "2026-12-22-retornavel/chegou-retornavel-post.jpg",
       "modo": "manual",
       "metricool_id": 480447793,
-      "obs": "nova tentativa com autoPublish false: Metricool manda notificação no app dele para o Eduardo publicar com um toque"
+      "obs": "tentativa via notificação ficou sobrando: o Eduardo publicou direto pelo Metricool às ~10h25; não publicar de novo"
+    },
+    {
+      "data": "2026-12-22T10:25",
+      "tipo": "POST",
+      "arquivo": "2026-12-22-retornavel/chegou-retornavel-post.jpg",
+      "modo": "manual",
+      "obs": "publicado pelo Eduardo direto no Metricool (\"publicar agora\"), funcionou mesmo acima do limite"
     }
   ]
 }
