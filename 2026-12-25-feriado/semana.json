@@ -39,6 +39,17 @@
    "titulo": "Feliz\n*Natal*",
    "tamanho": 170,
    "sub": "Estamos abertos no feriado. Entrega só pelo iFood."
+  },
+  {
+   "arquivo": "vespera-natal-story-horario.jpg",
+   "enfeite": "natal",
+   "formato": "story",
+   "modelo": "foto",
+   "foto": "_assets/fachada.jpg",
+   "tag": "Véspera de Natal",
+   "titulo": "Abertos hoje\n*das 8h às 00h*",
+   "tamanho": 118,
+   "sub": "Faltou gelo, refri ou chocolate pra ceia? Entrega só pelo iFood."
   }
  ]
 }
