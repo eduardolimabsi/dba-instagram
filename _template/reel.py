@@ -27,7 +27,7 @@ texto_html = f"""<html><head>{BASE}</head><body style="--h:1920px">
 <h1 style="--fs:{spec.get('tamanho',120)}px;margin-top:0">{titulo_html(spec['titulo'])}</h1>
 <div class="sub" style="font-size:36px;margin-top:20px">{H.escape(spec.get('sub',''))}</div>
 <div class="cta" style="margin-top:30px;padding-top:20px;display:block">
-<b style="font-size:34px">Peça pelo iFood ou WhatsApp · (61) 98341-7930</b>
+<b style="font-size:34px">Entrega só pelo iFood · WhatsApp (61) 98341-7930</b>
 <span style="display:block;font-size:26px">QNP 36 CJ J LT 02 · Ceilândia Sul · Todos os dias até 00h</span></div>
 {f'<div class="legal" style="font-size:19px;white-space:normal">{legal}</div>' if legal else ''}
 </div></body></html>"""

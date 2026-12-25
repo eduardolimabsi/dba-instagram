@@ -142,11 +142,11 @@ def peca_html(p):
         corpo.append('<div class="chips">' + "".join(f'<span class="chip">{html.escape(c)}</span>' for c in p["chips"]) + "</div>")
     legal = "Beba com moderação. Venda de bebidas alcoólicas proibida para menores de 18 anos." if p.get("alcool") else ""
     if story:
-        foot = f"""<div class="foot"><div class="cta"><div><b>(61) 98341-7930</b><span style="display:block">QNP 36 CJ J LT 02 · Ceilândia Sul</span><span style="display:block">Peça pelo iFood ou WhatsApp</span></div></div>
+        foot = f"""<div class="foot"><div class="cta"><div><b>Entrega só pelo iFood</b><span style="display:block">Dúvidas: WhatsApp (61) 98341-7930</span><span style="display:block">QNP 36 CJ J LT 02 · Ceilândia Sul</span></div></div>
         {f'<div class="legal">{legal}</div>' if legal else ''}</div>"""
     else:
         foot = f"""<div class="foot"><div class="cta">
-         <div><b>Peça pelo iFood ou WhatsApp</b><span style="display:block">(61) 98341-7930</span><span style="display:block">QNP 36 CJ J LT 02 · Ceilândia Sul</span></div>
+         <div><b>Entrega só pelo iFood</b><span style="display:block">Dúvidas: WhatsApp (61) 98341-7930</span><span style="display:block">QNP 36 CJ J LT 02 · Ceilândia Sul</span></div>
          <div class="hr"><span>Todos os dias</span><b style="display:block">até 00h</b></div></div>
         {f'<div class="legal">{legal}</div>' if legal else ''}</div>"""
     corpo.append(foot)

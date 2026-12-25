@@ -37,3 +37,4 @@ os posts ficam agendados no próprio Instagram e os stories ficam no Muse, que p
   - hashtags sem nome de bebida alcoólica ou de venda (sem #cerveja, #bebidas, #drinks, #deliverydebebidas, #sextou); use só as locais: #ceilandia #ceilandiasul #brasiliadf #distribuidora #deliveryceilandia #churrasco #domingo #fimdesemana #natal;
   - aviso legal na legenda: "Beba com moderação. Proibido para menores de 18 anos." (sem a palavra "venda").
 - Entrega: a loja NÃO tem entrega própria (motoboy). Entrega é só pelo iFood. Nunca escrever "a gente leva", "a gente entrega" ou "delivery pelo WhatsApp"; frisar "Entrega só pelo iFood". WhatsApp (61) 98341-7930 só como contato (pedido do Eduardo, 20/12/2026).
+- Rodapé das artes e textos: nunca "Peça pelo iFood ou WhatsApp", "pelo iFood ou WhatsApp" nem "chama no WhatsApp para pedir". O rodapé do `_template/render.py` diz "Entrega só pelo iFood" e "Dúvidas: WhatsApp (61) 98341-7930" (pedido do Eduardo, 25/12/2026).
