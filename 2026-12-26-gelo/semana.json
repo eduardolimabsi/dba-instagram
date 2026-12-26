@@ -1,0 +1,12 @@
+{
+ "pecas": [
+  {"arquivo": "chegou-gelo-post.jpg", "formato": "post", "modelo": "chamada",
+   "tag": "Chegou hoje", "titulo": "Chegou\n*gelo!*", "tamanho": 170,
+   "sub": "Gelo fresquinho na loja pro calor de hoje. Entrega só pelo iFood.",
+   "chips": ["Gelo", "Refri", "Sucos", "Água"]},
+  {"arquivo": "chegou-gelo-story.jpg", "formato": "story", "modelo": "chamada",
+   "tag": "Chegou hoje", "titulo": "Chegou\n*gelo!*", "tamanho": 190,
+   "sub": "Gelo fresquinho na loja pro calor de hoje. Entrega só pelo iFood.",
+   "chips": ["Gelo", "Refri", "Sucos", "Água"]}
+ ]
+}

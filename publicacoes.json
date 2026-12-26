@@ -307,6 +307,20 @@
       "arquivo": "2026-12-25-video/video-camara-fria.mp4",
       "modo": "muse",
       "obs": "vídeo da câmara fria; agenda em muse/video-camara-fria.md (aguardando o Eduardo colar no Muse)"
+    },
+    {
+      "data": "2026-12-26T15:30",
+      "tipo": "POST",
+      "arquivo": "2026-12-26-gelo/chegou-gelo-post.jpg",
+      "modo": "muse",
+      "obs": "agenda em muse/gelo.md (aguardando o Eduardo colar no Muse)"
+    },
+    {
+      "data": "2026-12-26T18:00",
+      "tipo": "STORY",
+      "arquivo": "2026-12-26-gelo/chegou-gelo-story.jpg",
+      "modo": "muse",
+      "obs": "agenda em muse/gelo.md (aguardando o Eduardo colar no Muse)"
     }
   ]
 }
