@@ -1,0 +1,17 @@
+{"pecas":[
+ {"arquivo":"post1-terca-semana-da-virada.jpg","formato":"post","modelo":"foto","foto":"_assets/mercearia-doces.jpg","tag":"Terça-feira",
+  "titulo":"Semana da\nvirada *até 00h*","tamanho":104,
+  "sub":"Chocolate, biscoito, sucos e snacks pertinho de casa. Entrega só pelo iFood.",
+  "chips":["Chocolate","Biscoito","Sucos","Snacks","Miojo"]},
+ {"arquivo":"post2-sexta-feriadao-ano-novo.jpg","formato":"post","modelo":"foto","foto":"_assets/camara-fria.jpg","tag":"Ano Novo · Sexta 01/01",
+  "titulo":"Feriadão\n*de Ano Novo*","tamanho":110,"alcool":true,
+  "sub":"Estamos abertos no feriado. Gelo, carvão e refri pro fim de semana. Entrega só pelo iFood.",
+  "chips":["Gelo","Carvão","Refri","Cerveja","Energético"]},
+ {"arquivo":"post3-domingo-primeiro-de-2027.jpg","formato":"post","modelo":"chamada","tag":"Domingo 03/01",
+  "titulo":"Primeiro\ndomingo\n*de 2027*","tamanho":140,"alcool":true,
+  "sub":"Churrasco em família? Abrimos às 9h, até 00h. Entrega só pelo iFood.",
+  "chips":["Carvão","Gelo","Refri","Sucos","Cerveja"]},
+ {"arquivo":"story-semana-atendimento.jpg","formato":"story","modelo":"foto","foto":"_assets/balcao-destilados-atendente.jpg","tag":"Hoje",
+  "titulo":"Tem gente\naqui *até 00h*","tamanho":130,"alcool":true,
+  "sub":"Faltou alguma coisa? Estamos abertos todos os dias até meia-noite. Entrega só pelo iFood."}
+]}
