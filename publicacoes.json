@@ -361,6 +361,20 @@
       "arquivo": "2026-12-29/story-semana-atendimento.jpg",
       "modo": "agendado",
       "metricool_id": 489706459
+    },
+    {
+      "data": "2027-01-01T11:00",
+      "tipo": "POST",
+      "arquivo": "2027-01-01-funcionamento/ano-novo-funcionamento-post.jpg",
+      "modo": "muse",
+      "obs": "agenda em muse/ano-novo.md (aguardando o Eduardo colar no Muse)"
+    },
+    {
+      "data": "2027-01-01T12:00",
+      "tipo": "STORY",
+      "arquivo": "2027-01-01-funcionamento/ano-novo-funcionamento-story.jpg",
+      "modo": "muse",
+      "obs": "agenda em muse/ano-novo.md (aguardando o Eduardo colar no Muse)"
     }
   ]
 }

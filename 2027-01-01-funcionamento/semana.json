@@ -1,0 +1,12 @@
+{
+ "pecas": [
+  {"arquivo": "ano-novo-funcionamento-post.jpg", "formato": "post", "modelo": "chamada",
+   "tag": "1º de janeiro", "titulo": "Feliz\n*ano novo!*", "tamanho": 150,
+   "sub": "Hoje funcionamos em horário normal, até as 00h. Entrega só pelo iFood.",
+   "chips": ["Horário normal", "Até as 00h"]},
+  {"arquivo": "ano-novo-funcionamento-story.jpg", "formato": "story", "modelo": "chamada",
+   "tag": "1º de janeiro", "titulo": "Feliz\n*ano novo!*", "tamanho": 170,
+   "sub": "Hoje funcionamos em horário normal, até as 00h. Entrega só pelo iFood.",
+   "chips": ["Horário normal", "Até as 00h"]}
+ ]
+}
